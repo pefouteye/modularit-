@@ -1,0 +1,4 @@
+#include "arihmetique.h"
+
+{
+}
